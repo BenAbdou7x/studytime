@@ -140,3 +140,5 @@ button:disabled { opacity: .45; cursor: default; }
 .seg { display: grid; grid-template-columns: 1fr 1fr; background: #E8E9F3; border-radius: 12px; padding: 4px; gap: 4px; }
 .seg button { border: 0; background: none; border-radius: 9px; min-height: 40px; font-weight: 650; }
 .seg button.on { background: #fff; box-shadow: var(--shadow); }
+.confirm-box { background: var(--accent-soft); border-radius: 12px; padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+.ok-text { color: #15803D; font-size: 14px; font-weight: 600; }

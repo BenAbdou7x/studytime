@@ -9,6 +9,7 @@ import Timetable from './screens/Timetable.jsx'
 import Courses from './screens/Courses.jsx'
 import Login from './screens/Login.jsx'
 import ClassPanel from './ClassPanel.jsx'
+import DataPanel from './DataPanel.jsx'
 import { enableReminders, maybeNotify, remindersOn, remindersSupported } from './lib/reminders.js'
 
 const TABS = [
@@ -90,12 +91,14 @@ function Main({ user }) {
             <>
               <p>Connecté avec <strong>{user.email}</strong>. Tes données sont sauvegardées en ligne et suivent ton compte sur tous tes appareils.</p>
               <ClassPanel klass={klass} members={members} me={me} actions={classActions} />
+              <DataPanel db={db} save={save} isMine={isMine} />
               <Reminders on={notif} setOn={setNotif} />
               <button className="btn danger full" onClick={() => supabase.auth.signOut()}><Icon name="logout" size={18} /> Se déconnecter</button>
             </>
           ) : (
             <>
               <p>Tes données sont enregistrées uniquement sur cet appareil, dans ce navigateur. Les comptes et le partage avec ta classe arrivent dès que la base en ligne est branchée.</p>
+              <DataPanel db={db} save={save} isMine={isMine} />
               <Reminders on={notif} setOn={setNotif} />
             </>
           )}
