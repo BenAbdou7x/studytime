@@ -2,6 +2,7 @@ import { useState } from 'react'
 import { DAYS, addDays, formatDue, nowHHMM, todayISO, weekday } from '../lib/dates.js'
 import { isCardDue, progressMap } from '../lib/progress.js'
 import { DeleteButton, Field, Icon, ShareToggle, SharedBadge, Sheet } from '../ui.jsx'
+import Packs from '../Packs.jsx'
 
 export default function Home({ db, save, remove, go, startQuiz, isMine, authorOf, klass }) {
   const [adding, setAdding] = useState(false)
@@ -23,6 +24,8 @@ export default function Home({ db, save, remove, go, startQuiz, isMine, authorOf
     <>
       <h1 className="hello">Bonjour !</h1>
       <p className="muted">{DAYS[today]} {new Date().toLocaleDateString('fr-FR', { day: 'numeric', month: 'long' })}</p>
+
+      <Packs db={db} save={save} isMine={isMine} />
 
       {isEmpty && (
         <section className="card intro">

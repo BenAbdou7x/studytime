@@ -1,0 +1,473 @@
+{
+ "studytime": 1,
+ "subjects": [
+  {
+   "name": "Sociologie",
+   "color": "#BE185D"
+  },
+  {
+   "name": "Informatique",
+   "color": "#0E7490"
+  }
+ ],
+ "courses": [
+  {
+   "subject": "Sociologie",
+   "title": "1-2 · Sociologie des organisations et organisation",
+   "content": "DÉFINITION : branche de la sociologie qui étudie les structures, les dynamiques et les comportements au sein des organisations, pour comprendre comment individus, groupes et institutions interagissent pour atteindre des objectifs collectifs.\n\nLES 5 THÈMES (S-P-C-C-I, « Samir Prend Ce Cadeau Inutile »)\n1. Structure organisationnelle : hiérarchies, division du travail, coordination\n2. Relations de pouvoir : autorité, leadership, conflits, négociations\n3. Culture organisationnelle : valeurs, normes, symboles partagés\n4. Processus de changement\n5. Interactions formelles et informelles (organigramme vs pause café)\n\nL'ORGANISATION : structure sociale formelle, conçue pour atteindre des objectifs spécifiques par la coordination et la régulation des activités de ses membres.\n\n3 PRINCIPES : les organisations sont différentes ; il existe des règles formelles et non formelles ; elles se ressemblent en général mais sont diverses à petite échelle.\n\nLES 6 CARACTÉRISTIQUES (D-D-A-C-C-R, « Deux Dromadaires Arrivent, Chantent, Cuisinent, Rient »)\n1. Division des tâches (caissier / magasinier)\n2. Distribution des rôles (le prof enseigne et note)\n3. Système d'autorité (chef de service)\n4. Système de coordination (réunion d'équipe)\n5. Système de communication (note de service / couloir)\n6. Système de rétribution (salaire contre travail)"
+  },
+  {
+   "subject": "Sociologie",
+   "title": "3-4 · Management et révolution industrielle",
+   "content": "MANAGEMENT : pratiques, méthodes et processus pour planifier, organiser, diriger et contrôler les ressources afin d'atteindre les objectifs de façon efficace (atteindre le but) et efficiente (sans gaspiller).\n\n6 CARACTÉRISTIQUES : gestion des ressources · prise de décision · planification · organisation · leadership · contrôle et évaluation.\n\n4 OBJECTIFS (P-P-C-C) : pérennité et compétitivité · parties prenantes · changements · ressources (coûts/bénéfices).\n\nRÉVOLUTION INDUSTRIELLE (1700-1800) : des fermes et petits commerces aux usines.\n3 ingrédients : énergie, innovations (machine à coton), transport (routes).\nProblème : comment organiser, maximiser la productivité, gérer tous ces travailleurs ?\nRéponse : l'école classique (Taylor, Fayol, Weber)."
+  },
+  {
+   "subject": "Sociologie",
+   "title": "5 · L'école classique (Taylor, Fayol, Weber)",
+   "content": "PRINCIPE : logique, méthode et rationalité ; améliorer la production ouvrière par des méthodes scientifiques.\n\nTAYLOR (1856-1917), ingénieur américain · The Principles of Scientific Management (1911) · OST\n- Moyens O-D-C-R : observer, décomposer les gestes, calculer/contrôler, rémunérer au rendement\n- Division horizontale (One Best Way) + division verticale (concevoir ≠ exécuter)\n- 4 principes : connaissance scientifique, sélection et formation des ouvriers, coopération, répartition direction/ouvriers\n\nFAYOL (1841-1925), ingénieur français · OAT\n- 14 principes (travail 1-3, direction 4-9, humain 10-14)\n- 5 tâches POCCC : planifier, organiser, commander, coordonner, contrôler (« Pas On Court Comme Cela »)\n- 6 fonctions : technique, commerciale, financière, sécurité, comptable, administrative\n\nWEBER (1864-1920), sociologue allemand · bureaucratie\n- 3 autorités : charismatique, traditionnelle, rationnelle\n- 6 principes D-H-S-R-I-É : division du travail, hiérarchie, sélection formelle, règles formelles, impersonnalité, évolution professionnelle\n\nAPPORTS : productivité, principes du management. LIMITES : technologiques, économiques, sociales ; « homme-machine »."
+  },
+  {
+   "subject": "Sociologie",
+   "title": "6 · L'école des relations humaines",
+   "content": "1930-1960, en réaction à l'homme-machine : le SOCIAL compte.\n3 idées : liberté psychologique → motivation ; besoin d'appartenance ; considération → satisfaction.\n\nMAYO (1880-1949) : expérience de Hawthorne (Western Electric). Les conditions matérielles changent peu la productivité : les ouvriers se sentent considérés. Effet Hawthorne : l'attention particulière améliore les résultats.\n\nMASLOW : pyramide des besoins (« Petit Singe Aime Escalader Rapidement ») : physiologiques, sécurité, appartenance, estime, réalisation de soi. Principes : universalité, émergence, dominance, insatiabilité, identification.\n\nHERZBERG : facteurs d'hygiène (absence = insatisfaction : salaire, conditions…) vs facteurs motivants (reconnaissance, autonomie, responsabilités…).\n\nMcGREGOR (1960) : théorie X (paresse, contrôle, argent) vs théorie Y (responsabilité, confiance, autonomie).\n\nLEWIN : leadership autoritaire, laisser-faire, démocratique (le plus efficace) ; dynamique de groupe.\n\nVROOM (1964) : motivation = Valence × Instrumentalité × Expectation.\n\nLOCKE et LATHAM (1968) : clarté, challenge, engagement, feedback, complexité."
+  },
+  {
+   "subject": "Sociologie",
+   "title": "7-8 · Socio-technique et analyse stratégique",
+   "content": "APPROCHE SOCIO-TECHNIQUE (années 1950, Trist et Emery, Tavistock Institute)\nL'entreprise est un système ouvert avec 2 sous-systèmes : technique (outils, procédures) et social (relations, motivation). L'efficacité vient de leur optimisation conjointe. Équipes semi-autonomes.\n\nANALYSE STRATÉGIQUE (Crozier et Friedberg, L'acteur et le système, 1977)\nAnalyse les organisations à partir des actions collectives et des intérêts individuels ; objet central : les relations de pouvoir. Approche ascendante (l'individu forme l'organisation).\n\n3 postulats : refus d'être un simple moyen ; liberté relative ; rationalité limitée (Simon).\n\nConcepts : acteur · enjeux (« l'enjeu fait l'acteur ») · stratégie · zone d'incertitude · ressources · sources de pouvoir (compétences, information, contacts extérieurs, règles) · système d'action concret.\n\nSchéma : sources de pouvoir → zones d'incertitude → jeux de pouvoir → système d'action concret.\n\nASTUCE COPIE : définition, auteur + date, liste complète, puis un exemple."
+  },
+  {
+   "subject": "Informatique",
+   "title": "Ch. 1 · Définition et histoire de l'informatique",
+   "content": "Objectifs du cours : concepts de base, composants d'un système, bureautique (Excel), réseaux et Internet, sécurité, impact sur la gestion.\n\nDÉFINITION (Larousse) : science du traitement automatique et rationnel de l'information.\n\nREPÈRES HISTORIQUES\n- 780-850 : Al-Khwarizmi, père de l'algèbre, origine du mot « algorithme », système décimal\n- 1642 : Pascaline (Pascal) · 1671 : machine de Leibniz (multiplie, divise)\n- 1801 : métier à tisser à cartes perforées (Jacquard)\n- 1834-1871 : Machine analytique (Babbage), premier algorithme (Ada Lovelace)\n- 1890 : machine à cartes perforées de Hollerith (futur IBM)\n- 1936 : Turing, « On Computable Numbers »\n- 1941 : Z3 (Zuse) · 1943-1946 : ENIAC · 1947 : transistor · 1951 : UNIVAC I · 1957 : FORTRAN\n\nLES 4 GÉNÉRATIONS\n1. 1940-1956 : lampes à vide (ENIAC)\n2. 1956-1963 : transistor (IBM 7090), COBOL, FORTRAN\n3. 1965-1971 : circuits intégrés (IBM 360), écrans, claviers, OS\n4. 1971 à aujourd'hui : microprocesseur (Apple II, IBM PC), Internet, cloud"
+  },
+  {
+   "subject": "Informatique",
+   "title": "Ch. 2 · Fonctionnement de l'ordinateur et processeur",
+   "content": "L'ordinateur : machine électronique programmable qui calcule en binaire. Minimum : processeur, horloge, mémoire, périphériques, bus de données et d'adresses, alimentation.\n\nPARCOURS D'UNE TOUCHE « A » : code ASCII 65 = 01000001 → contrôleur clavier → bus → processeur → RAM → contrôleur vidéo → affichage.\n\nCARTE MÈRE : grand circuit imprimé qui relie les éléments.\n\nPROCESSEUR (CPU) : cerveau de l'ordinateur, opérations arithmétiques et logiques.\nCritères : fréquence (GHz), nombre de cœurs, mémoire cache, Hyper-Threading.\nGammes Intel : i3 (bureautique), i5 (standard entreprise), i7/i9 (calcul intensif). AMD : Ryzen 3/5/7.\n\nGÉNÉRATION D'UN CPU : finesse de gravure (nm), architecture et IPC (P-Cores / E-Cores), connectivité (DDR5, PCIe 4.0/5.0, Wi-Fi 6E/7), efficacité énergétique (performance par watt).\n\nRAM : mémoire vive rapide et non permanente.\n1 octet = 8 bits (0 à 255) · 1 Ko = 1024 octets · 1 Mo = 1024 Ko · 1 Go = 1024 Mo · 1 To = 1024 Go.\n\nINTERACTION AVEC LE MATÉRIEL : BIOS (programme de base en ROM), firmware (propre à chaque composant), drivers (pilotes).\n\nENCODAGE / DÉCODAGE : l'information descend de l'application vers le binaire du CPU, puis remonte vers l'utilisateur."
+  },
+  {
+   "subject": "Informatique",
+   "title": "Ch. 3 · Numération et encodage des caractères",
+   "content": "BASES : binaire (2), décimale (10), hexadécimale (16 : 0-9, A-F).\n\nBINAIRE → DÉCIMAL : puissances de 2 de droite à gauche. (11011)₂ = 16+8+0+2+1 = 27\nDÉCIMAL → BINAIRE : divisions par 2, restes lus de bas en haut. 25 = (11001)₂ · 42 = (101010)₂\nHEXA → DÉCIMAL : puissances de 16. (3A)₁₆ = 58 · (ABC)₁₆ = 2748\nDÉCIMAL → HEXA : divisions par 16. 255 = (FF)₁₆ · 1000 = (3E8)₁₆\nHEXA → BINAIRE : chaque chiffre = 4 bits. (A3F7)₁₆ = 1010 0011 1111 0111\n\nASCII : 128 caractères sur 7 bits. 0-31 et 127 : contrôle · 32 : espace · 33-126 : imprimables. '0' = 48, 'A' = 65, 'a' = 97.\nANSI (ASCII étendu) : 8 bits, 256 caractères, accents.\nUNICODE : répertoire universel ; UTF-8 (rétrocompatible ASCII, standard du web) et UTF-16.\n\nTRANSMISSION : mode binaire (copie exacte : exe, images) vs mode ASCII (texte brut, adapte les retours à la ligne)."
+  },
+  {
+   "subject": "Informatique",
+   "title": "Ch. 4 · Le système d'exploitation",
+   "content": "DÉFINITION : logiciel central qui coordonne matériel, logiciels et utilisateur (chef d'orchestre).\n\nABSTRACTION : l'OS masque la complexité du matériel ; un logiciel envoie une requête standard, l'OS la traduit via le pilote (driver).\n\n3 COMPOSANTES\na. Le noyau (kernel) : gère la RAM, le temps processeur, les entrées-sorties, la sécurité.\nb. Le shell : interface graphique ou ligne de commande.\nc. Le système de fichiers : organise, localise et sécurise les fichiers (arborescence)."
+  }
+ ],
+ "decks": [
+  {
+   "title": "Socio : organisations et école classique",
+   "subject": "Sociologie",
+   "color": "#BE185D",
+   "cards": [
+    {
+     "front": "Définition de la sociologie des organisations",
+     "back": "Branche de la sociologie qui étudie les structures, les dynamiques et les comportements au sein des organisations. Elle cherche à comprendre comment individus, groupes et institutions interagissent pour atteindre des objectifs collectifs, en tenant compte des contraintes structurelles, culturelles et sociales."
+    },
+    {
+     "front": "Les 5 thèmes étudiés par la sociologie des organisations",
+     "back": "1. Structure organisationnelle\n2. Relations de pouvoir\n3. Culture organisationnelle\n4. Processus de changement\n5. Interactions formelles et informelles\nMémo S-P-C-C-I : « Samir Prend Ce Cadeau Inutile »"
+    },
+    {
+     "front": "Définition de l'organisation",
+     "back": "Structure sociale formelle, intentionnellement conçue pour atteindre des objectifs spécifiques, à travers la coordination et la régulation des activités de ses membres. Elle combine des éléments structurels, culturels et humains dans un cadre institutionnalisé."
+    },
+    {
+     "front": "Objet de la sociologie des organisations",
+     "back": "Analyser l'action collective organisée et les formes organisationnelles. Le phénomène organisationnel est un phénomène de société : nous vivons dans une société organisationnelle complexe."
+    },
+    {
+     "front": "Les 3 principes sur les organisations",
+     "back": "1. Elles sont différentes : elles n'agissent pas pareil pour atteindre leurs objectifs\n2. Il existe des règles formelles et non formelles\n3. Semblables en général, mais diverses quand on réduit l'échelle d'analyse"
+    },
+    {
+     "front": "Les 6 caractéristiques d'une organisation",
+     "back": "1. Division des tâches\n2. Distribution des rôles\n3. Système d'autorité\n4. Système de coordination\n5. Système de communication\n6. Système de rétribution\nMémo D-D-A-C-C-R : « Deux Dromadaires Arrivent, Chantent, Cuisinent, Rient »"
+    },
+    {
+     "front": "Définition du management des organisations",
+     "back": "Ensemble des pratiques, méthodes et processus pour planifier, organiser, diriger et contrôler les ressources (humaines, financières, matérielles, technologiques) afin d'atteindre les objectifs, de manière efficace et efficiente."
+    },
+    {
+     "front": "Efficace vs efficient",
+     "back": "Efficace = atteindre le but.\nEfficient = l'atteindre sans gaspiller les ressources."
+    },
+    {
+     "front": "Les 6 caractéristiques principales du management",
+     "back": "Gestion des ressources · Prise de décision · Planification · Organisation · Leadership · Contrôle et évaluation"
+    },
+    {
+     "front": "Les 4 objectifs du management",
+     "back": "Pérennité et compétitivité · Parties prenantes (employés, clients, actionnaires) · Changements (s'adapter) · Ressources (minimiser coûts, maximiser bénéfices)\nMémo P-P-C-C"
+    },
+    {
+     "front": "Révolution industrielle : période et 3 ingrédients",
+     "back": "1700-1800. Passage des fermes et petits commerces aux usines.\n3 ingrédients : énergie (les machines remplacent le travail manuel), innovations (ex. machine à coton), transport (ex. routes)."
+    },
+    {
+     "front": "Les 3 pères fondateurs de l'école classique",
+     "back": "Frederick Taylor (OST) · Henri Fayol (administration) · Max Weber (bureaucratie)"
+    },
+    {
+     "front": "Principe de l'école classique",
+     "back": "Logique, méthode et rationalité dans toute démarche managériale. Objectif : améliorer la production ouvrière par des méthodes scientifiques."
+    },
+    {
+     "front": "Taylor : œuvre, date et invention",
+     "back": "The Principles of Scientific Management (1911). Il invente l'Organisation Scientifique du Travail (OST). Objectif double : maximum de prospérité pour l'employeur + le plus d'avantages pour l'employé."
+    },
+    {
+     "front": "Taylor : les 2 divisions du travail",
+     "back": "Division HORIZONTALE : « One Best Way » (parcellisation des tâches).\nDivision VERTICALE : concevoir ≠ exécuter.\n+ salaire au rendement → forte productivité."
+    },
+    {
+     "front": "Taylor : les 4 principes du management",
+     "back": "1. Connaissance scientifique à la place de l'empirique\n2. Sélection et formation scientifique des ouvriers\n3. Coopération franche vers l'objectif\n4. Répartition des tâches direction / ouvriers"
+    },
+    {
+     "front": "Fayol : qu'est-ce que l'OAT ?",
+     "back": "Organisation Administrative du Travail : 14 principes · 5 tâches (POCCC) · 6 fonctions."
+    },
+    {
+     "front": "Fayol : les 14 principes d'administration",
+     "back": "Travail : 1 Division du travail · 2 Autorité et responsabilité · 3 Discipline\nDirection : 4 Unité de commandement · 5 Unité de direction · 6 Intérêt général prime · 7 Rémunération équitable · 8 Centralisation/décentralisation · 9 Voie hiérarchique\nHumain : 10 Ordre social · 11 Équité · 12 Stabilité du personnel · 13 Initiative · 14 Union du personnel"
+    },
+    {
+     "front": "Fayol : les 5 tâches de la fonction administrative",
+     "back": "POCCC : Planifier · Organiser · Commander · Coordonner · Contrôler\nMémo : « Pas On Court Comme Cela »"
+    },
+    {
+     "front": "Fayol : les 6 fonctions de l'entreprise",
+     "back": "Technique · Commerciale · Financière · Sécurité · Comptable · Administrative (T-C-F-S-C-A)"
+    },
+    {
+     "front": "Weber : sur quoi repose la bureaucratie ?",
+     "back": "Division du travail · hiérarchie clairement définie · règles et normes précises · relations impersonnelles."
+    },
+    {
+     "front": "Weber : les 3 types d'autorité",
+     "back": "Charismatique (un chef exceptionnel) · Traditionnelle (« on a toujours fait comme ça ») · Rationnelle (les règles et la loi)"
+    },
+    {
+     "front": "Weber : les 6 principes de la bureaucratie",
+     "back": "Division du travail · Hiérarchisation du pouvoir · Sélection formelle · Règles et normes formelles · Impersonnalité · Évolution professionnelle\nMémo D-H-S-R-I-É : « Des Hommes Sérieux Respectent Ici l'Étiquette »"
+    },
+    {
+     "front": "Apports et limites de l'école classique",
+     "back": "Apports : hausse de la productivité et de la prospérité, pose les principes du management.\nLimites : technologiques, économiques, sociales (T-É-S). L'ouvrier est traité comme un « homme-machine »."
+    }
+   ]
+  },
+  {
+   "title": "Socio : relations humaines et analyse stratégique",
+   "subject": "Sociologie",
+   "color": "#6D28D9",
+   "cards": [
+    {
+     "front": "École des relations humaines : période et idée",
+     "back": "1930-1960. Née en réaction au management scientifique (contre l'homme-machine). Elle met en avant l'importance du SOCIAL dans les organisations."
+    },
+    {
+     "front": "Les 3 idées clés des relations humaines",
+     "back": "1. La liberté psychologique nourrit la motivation\n2. On a besoin d'appartenir à un groupe\n3. La considération de la direction crée la satisfaction"
+    },
+    {
+     "front": "Théories de contenu vs théories de processus",
+     "back": "Contenu : les forces qui nous poussent à agir (Maslow, Herzberg, McGregor).\nProcessus : comment ces forces interagissent avec l'environnement (Vroom, Skinner, Locke et Latham)."
+    },
+    {
+     "front": "Mayo : l'expérience de Hawthorne",
+     "back": "Western Electric Company (près de Chicago). On fait varier les conditions matérielles (éclairage…) : la productivité varie peu, car les ouvriers se sentent considérés et membres d'un groupe. Naissance des relations humaines en 1933."
+    },
+    {
+     "front": "Conclusions de Mayo",
+     "back": "Sentiments et relations comptent · le travail dépend de la capacité sociale (≠ Taylor) · récompenses non financières · la spécialisation n'est pas la plus efficace · l'environnement social influence plus que les règles · les dirigeants doivent maîtriser les relations humaines"
+    },
+    {
+     "front": "Effet Hawthorne",
+     "back": "Tendance des travailleurs qui bénéficient d'une attention particulière à donner les résultats escomptés."
+    },
+    {
+     "front": "Maslow : les 5 niveaux de la pyramide (du bas vers le haut)",
+     "back": "1 Physiologiques · 2 Sécurité · 3 Appartenance · 4 Estime · 5 Réalisation de soi\nMémo : « Petit Singe Aime Escalader Rapidement »"
+    },
+    {
+     "front": "Maslow : les 5 principes",
+     "back": "Universalité · Émergence (un besoin ne motive que si le précédent est satisfait) · Dominance (un besoin satisfait ne motive plus) · Insatiabilité · Identification"
+    },
+    {
+     "front": "Maslow : « reprendre des études » correspond à quel niveau ?",
+     "back": "Niveau 5 : réalisation de soi"
+    },
+    {
+     "front": "Herzberg : les 2 types de facteurs",
+     "back": "Facteurs d'hygiène (leur absence crée l'insatisfaction) : salaire, conditions de travail, statut, supervision, sécurité.\nFacteurs motivants (satisfaction) : réalisation de soi, carrière, autonomie, responsabilités, reconnaissance, intérêt du travail."
+    },
+    {
+     "front": "McGregor : théorie X vs théorie Y",
+     "back": "X : les hommes sont paresseux → management directif, contrôle, motivation par l'argent.\nY : les hommes aiment travailler et assument des responsabilités → autonomie, confiance. (The Human Side of Enterprise, 1960)"
+    },
+    {
+     "front": "Lewin : les 3 types de leadership",
+     "back": "Autoritaire (le chef impose tout) · Laisser-faire (le chef ne s'occupe de rien) · Démocratique (prend en compte les suggestions, le plus efficace)"
+    },
+    {
+     "front": "Vroom : la théorie VIE (1964)",
+     "back": "Motivation = Valence × Instrumentalité × Expectation.\nV : valeur du gain · I : probabilité d'obtenir le gain · E : « suis-je capable ? ». Si un seul est nul, la motivation est nulle."
+    },
+    {
+     "front": "Locke et Latham (1968) : les 5 principes des objectifs",
+     "back": "Clarté · Challenge · Engagement · Feedback · Complexité"
+    },
+    {
+     "front": "Approche socio-technique : auteurs et idée",
+     "back": "Trist et Emery (Tavistock Institute, années 1950). L'entreprise est un système ouvert avec 2 sous-systèmes interdépendants : technique et social. L'efficacité dépend de leur OPTIMISATION CONJOINTE."
+    },
+    {
+     "front": "Définition de l'analyse stratégique",
+     "back": "Théorie qui analyse les problèmes des organisations à partir des actions collectives, des comportements et des intérêts individuels. Objet central : les relations de pouvoir."
+    },
+    {
+     "front": "Analyse stratégique : auteurs et livre",
+     "back": "Michel Crozier et Erhard Friedberg, L'acteur et le système (1977)."
+    },
+    {
+     "front": "Analyse stratégique : les 3 postulats",
+     "back": "1. Les individus refusent d'être traités comme des moyens\n2. Ils ont une liberté relative\n3. Ils sont rationnels mais limités (rationalité limitée, Simon)"
+    },
+    {
+     "front": "Zone d'incertitude",
+     "back": "Zone où le comportement d'un acteur est imprévisible pour les autres, quelle que soit sa position hiérarchique."
+    },
+    {
+     "front": "Les 4 sources de pouvoir (Crozier)",
+     "back": "Compétences · maîtrise de l'information · contacts extérieurs · maîtrise des règles"
+    },
+    {
+     "front": "Système d'action concret",
+     "back": "Manière dont les acteurs régulent leurs relations : règles formelles, informelles et alliances entre groupes d'acteurs."
+    },
+    {
+     "front": "Approche descendante vs ascendante",
+     "back": "Théories classiques : l'organisation forme l'individu (descendante).\nAnalyse stratégique : l'individu forme l'organisation (ascendante)."
+    }
+   ]
+  },
+  {
+   "title": "Info : histoire et générations",
+   "subject": "Informatique",
+   "color": "#0E7490",
+   "cards": [
+    {
+     "front": "Définition de l'informatique (Larousse)",
+     "back": "Science du traitement automatique et rationnel de l'information, considérée comme le support des connaissances et des communications. Ensemble des applications de cette science, mettant en œuvre des matériels (ordinateurs) et des logiciels."
+    },
+    {
+     "front": "Qui est considéré comme le « père de l'algèbre » et d'où vient le mot « algorithme » ?",
+     "back": "Al-Khwarizmi (780-850). Le mot « algorithme » dérive de son nom."
+    },
+    {
+     "front": "1642 : quelle invention ?",
+     "back": "La Pascaline de Blaise Pascal, calculatrice mécanique (additions et soustractions)."
+    },
+    {
+     "front": "1801 : Jacquard",
+     "back": "Métier à tisser programmable avec des cartes perforées."
+    },
+    {
+     "front": "Babbage et Ada Lovelace",
+     "back": "Babbage conçoit la Machine analytique (1834-1871), premier ordinateur programmable (jamais achevé). Ada Lovelace écrit le premier algorithme pour cette machine."
+    },
+    {
+     "front": "1936 : Alan Turing",
+     "back": "Publie « On Computable Numbers », bases théoriques de l'informatique moderne."
+    },
+    {
+     "front": "Z3 de Konrad Zuse",
+     "back": "1941, Allemagne : premier calculateur avec programme enregistré en mémoire, électromécanique."
+    },
+    {
+     "front": "ENIAC",
+     "back": "1943-1946 : premier ordinateur électronique généraliste (pesait 30 tonnes)."
+    },
+    {
+     "front": "1947 : quelle invention ?",
+     "back": "Le transistor (Bell Labs), qui remplace les tubes à vide."
+    },
+    {
+     "front": "1ère génération d'ordinateurs",
+     "back": "1940-1956 : lampes (tubes) à vide. Gigantesques, peu fiables, langage machine. Ex. : ENIAC."
+    },
+    {
+     "front": "2ème génération d'ordinateurs",
+     "back": "1956-1963 : le transistor. Plus petits et fiables, assembleur, COBOL, FORTRAN. Ex. : IBM 7090."
+    },
+    {
+     "front": "3ème génération d'ordinateurs",
+     "back": "1965-1971 : circuits intégrés. Claviers, écrans, premiers systèmes d'exploitation. Ex. : IBM 360."
+    },
+    {
+     "front": "4ème génération d'ordinateurs",
+     "back": "1971 à aujourd'hui : le microprocesseur (VLSI). Ordinateur personnel, Internet, interfaces graphiques. Ex. : Apple II, IBM PC."
+    }
+   ]
+  },
+  {
+   "title": "Info : matériel, processeur et mémoire",
+   "subject": "Informatique",
+   "color": "#0F766E",
+   "cards": [
+    {
+     "front": "Définition de l'ordinateur",
+     "back": "Machine électronique programmable capable de réaliser des calculs logiques sous une formulation binaire (0 et 1)."
+    },
+    {
+     "front": "Éléments minimum d'un ordinateur",
+     "back": "Processeur, horloge, mémoire, périphériques, deux bus (données et adresses), alimentation et coffret."
+    },
+    {
+     "front": "Code ASCII de la lettre « A »",
+     "back": "65 en décimal = 01000001 en binaire."
+    },
+    {
+     "front": "Rôle du processeur (CPU)",
+     "back": "Cerveau de l'ordinateur : il organise les échanges de données entre composants et exécute les programmes, avec des opérations arithmétiques et logiques."
+    },
+    {
+     "front": "Les 4 critères de performance d'un processeur",
+     "back": "Fréquence (GHz) · nombre de cœurs · mémoire cache · Hyper-Threading"
+    },
+    {
+     "front": "Que veut dire 3 GHz ?",
+     "back": "3 milliards de cycles par seconde."
+    },
+    {
+     "front": "Avantage d'un processeur Quad-Core",
+     "back": "4 cœurs traitent 4 tâches lourdes en même temps : le temps T devient T/4."
+    },
+    {
+     "front": "Mémoire cache",
+     "back": "Mémoire ultra-rapide de petite capacité intégrée au processeur ; elle stocke les données les plus utilisées pour éviter d'aller dans la RAM."
+    },
+    {
+     "front": "Hyper-Threading",
+     "back": "Un cœur physique se présente comme deux cœurs logiques, pour utiliser ses temps morts (le cuisinier coupe les légumes pendant que l'eau chauffe)."
+    },
+    {
+     "front": "Core i3 / i5 / i7-i9",
+     "back": "i3 : bureautique simple · i5 : standard en entreprise · i7/i9 : calculs intensifs, vidéo, 3D. (Chez AMD : Ryzen 3, 5, 7)"
+    },
+    {
+     "front": "Ce qui définit la génération d'un CPU",
+     "back": "Finesse de gravure (nm) · architecture et IPC · connectivité (DDR5, PCIe, Wi-Fi) · efficacité énergétique"
+    },
+    {
+     "front": "P-Cores et E-Cores",
+     "back": "Architecture hybride (Intel 12e génération) : P-Cores pour les tâches lourdes, E-Cores économes pour les tâches de fond."
+    },
+    {
+     "front": "Définition de la RAM",
+     "back": "Mémoire vive : accès rapide, lecture/écriture, non permanente (se vide à la coupure du courant)."
+    },
+    {
+     "front": "Bit, octet et valeurs d'un octet",
+     "back": "1 bit = 0 ou 1. 1 octet = 8 bits, de 0 (00000000) à 255 (11111111), soit 256 valeurs."
+    },
+    {
+     "front": "1 Ko, 1 Mo, 1 Go",
+     "back": "1 Ko = 1024 octets · 1 Mo = 1024 Ko · 1 Go = 1024 Mo · 1 To = 1024 Go"
+    },
+    {
+     "front": "Le BIOS",
+     "back": "Programme de base stocké sur la carte mère (ROM/EPROM), exécuté avant le système d'exploitation : il vérifie le matériel et gère les relations entre processeur et composants."
+    },
+    {
+     "front": "Firmware et driver",
+     "back": "Firmware : programme propre à un composant pour qu'il soit reconnu. Driver (pilote) : couche suivante qui permet au matériel d'interagir avec le reste de l'ordinateur."
+    },
+    {
+     "front": "Encodage vs décodage",
+     "back": "Encodage : du langage humain vers le binaire (application → OS → pilotes/BIOS → CPU).\nDécodage : chemin inverse, du binaire vers texte, image ou son."
+    }
+   ]
+  },
+  {
+   "title": "Info : numération, ASCII et système d'exploitation",
+   "subject": "Informatique",
+   "color": "#4F46E5",
+   "cards": [
+    {
+     "front": "Les 3 bases de numération",
+     "back": "Binaire (base 2 : 0, 1) · Décimale (base 10 : 0 à 9) · Hexadécimale (base 16 : 0 à 9 et A à F)"
+    },
+    {
+     "front": "Convertir (11011)₂ en décimal",
+     "back": "16 + 8 + 0 + 2 + 1 = 27"
+    },
+    {
+     "front": "Convertir (25)₁₀ en binaire",
+     "back": "(11001)₂ (divisions successives par 2, restes lus de bas en haut)"
+    },
+    {
+     "front": "Convertir (42)₁₀ en binaire",
+     "back": "(101010)₂"
+    },
+    {
+     "front": "Convertir (3A)₁₆ en décimal",
+     "back": "3 × 16 + 10 = 58"
+    },
+    {
+     "front": "Convertir (ABC)₁₆ en décimal",
+     "back": "10 × 256 + 11 × 16 + 12 = 2748"
+    },
+    {
+     "front": "Convertir (255)₁₀ en hexadécimal",
+     "back": "(FF)₁₆"
+    },
+    {
+     "front": "Convertir (1000)₁₀ en hexadécimal",
+     "back": "(3E8)₁₆"
+    },
+    {
+     "front": "Convertir (A3F7)₁₆ en binaire",
+     "back": "1010 0011 1111 0111 (chaque chiffre hexa = 4 bits)"
+    },
+    {
+     "front": "ASCII : nombre de caractères et de bits",
+     "back": "128 caractères (0 à 127), codés sur 7 bits (stockés dans un octet avec le 8e bit à 0)."
+    },
+    {
+     "front": "ASCII : répartition des caractères",
+     "back": "0-31 et 127 : caractères de contrôle · 32 : espace · 33-126 : caractères imprimables"
+    },
+    {
+     "front": "ASCII étendu (ANSI)",
+     "back": "Utilise les 8 bits : 256 caractères, ajoute les lettres accentuées (é, à, ç)."
+    },
+    {
+     "front": "Unicode, UTF-8 et UTF-16",
+     "back": "Unicode : répertoire universel de caractères (arabe, chinois…). UTF-8 est rétrocompatible avec l'ASCII ; c'est le standard du web."
+    },
+    {
+     "front": "Mode de transmission binaire vs ASCII",
+     "back": "Binaire : copie exacte bit par bit (exe, images, vidéos).\nASCII : pour le texte brut, adapte les retours à la ligne au système."
+    },
+    {
+     "front": "Codes ASCII de '0', 'A', 'a' et de l'espace",
+     "back": "'0' = 48 · 'A' = 65 · 'a' = 97 · espace = 32"
+    },
+    {
+     "front": "Définition du système d'exploitation",
+     "back": "Logiciel central qui coordonne le matériel, les logiciels et l'utilisateur, comme un chef d'orchestre. Il masque la complexité du matériel (abstraction)."
+    },
+    {
+     "front": "Les 3 composantes d'un système d'exploitation",
+     "back": "Le noyau (kernel) : gère RAM, processeur, entrées-sorties, sécurité.\nLe shell : interface graphique ou ligne de commande.\nLe système de fichiers : organise le stockage."
+    }
+   ]
+  }
+ ]
+}

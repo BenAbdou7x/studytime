@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import { PALETTE } from '../lib/colors.js'
 import { isCardDue, progressMap } from '../lib/progress.js'
+import Packs from '../Packs.jsx'
 import { ColorPicker, DeleteButton, Empty, Field, Icon, PageHead, ShareToggle, SharedBadge, Sheet } from '../ui.jsx'
 
 export default function Decks({ db, save, remove, startQuiz, isMine, authorOf, klass }) {
@@ -23,6 +24,7 @@ export default function Decks({ db, save, remove, startQuiz, isMine, authorOf, k
   return (
     <>
       <PageHead title="Fiches" action={<button className="btn" onClick={() => setEditing({})}><Icon name="plus" size={18} /> Nouveau paquet</button>} />
+      <Packs db={db} save={save} isMine={isMine} />
       {db.decks.length === 0 && <Empty title="Aucun paquet de fiches" text="Un paquet regroupe des fiches question/réponse sur un même thème, par exemple « Maths : dérivées »." />}
       <div className="list">
         {db.decks.map((d) => {

@@ -142,3 +142,5 @@ button:disabled { opacity: .45; cursor: default; }
 .seg button.on { background: #fff; box-shadow: var(--shadow); }
 .confirm-box { background: var(--accent-soft); border-radius: 12px; padding: 12px; display: flex; flex-direction: column; gap: 10px; }
 .ok-text { color: #15803D; font-size: 14px; font-weight: 600; }
+.card.pack { box-shadow: inset 0 0 0 2px var(--accent); display: flex; flex-direction: column; gap: 12px; }
+.card.pack h2 { margin: 0; }
