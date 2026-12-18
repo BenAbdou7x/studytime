@@ -120,8 +120,10 @@ create policy "items: supprimer" on public.items
 
 grant execute on function public.create_class(text, text) to authenticated;
 grant execute on function public.join_class(text, text) to authenticated;
-revoke execute on function public.create_class(text, text) from anon;
-revoke execute on function public.join_class(text, text) from anon;
+revoke execute on function public.create_class(text, text) from public, anon;
+revoke execute on function public.join_class(text, text) from public, anon;
+revoke execute on function public.is_member(uuid) from public, anon;
+grant execute on function public.is_member(uuid) to authenticated;
 
 -- ─── Droits d'accès pour les utilisateurs connectés ──────────────────────
 -- (Les nouveaux projets Supabase ne les donnent plus automatiquement.)
