@@ -13,7 +13,7 @@ npm run build    # version finale dans dist/
 ## Deux modes
 
 - **Mode local** (par défaut) : pas de compte, les données restent dans le navigateur de l'appareil.
-- **Mode compte** : crée un projet gratuit sur supabase.com, exécute `supabase/schema.sql` dans le SQL Editor, puis copie `.env.example` en `.env` et remplis `VITE_SUPABASE_URL` et `VITE_SUPABASE_ANON_KEY`. L'appli demande alors une connexion par lien e-mail, sauvegarde tout en ligne, et permet de créer ou rejoindre une classe avec un code pour partager fiches, cours, horaires et devoirs.
+- **Mode compte** : crée un projet gratuit sur supabase.com, exécute `supabase/schema.sql` dans le SQL Editor, puis copie `.env.example` en `.env` et remplis `VITE_SUPABASE_URL` et `VITE_SUPABASE_ANON_KEY`. L'appli demande alors une connexion par e-mail et mot de passe (désactive « Confirm email » dans Supabase › Authentication pour éviter la limite d'e-mails du plan gratuit), sauvegarde tout en ligne, et permet de créer ou rejoindre une classe avec un code pour partager fiches, cours, horaires et devoirs.
 
 ## Organisation
 
