@@ -27,8 +27,8 @@ jobs:
       - run: npm run build
         env:
           # Valeurs publiques (clé « publishable ») : la sécurité vient des règles RLS de schema.sql.
-          VITE_SUPABASE_URL: ${{ vars.SUPABASE_URL }}
-          VITE_SUPABASE_ANON_KEY: ${{ vars.SUPABASE_ANON_KEY }}
+          VITE_SUPABASE_URL: https://xobbiqqbcfjcetmjhydm.supabase.co
+          VITE_SUPABASE_ANON_KEY: sb_publishable_0Lm63Ulp7oDcXWtQq80H2A_rxR_zIiG
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist
